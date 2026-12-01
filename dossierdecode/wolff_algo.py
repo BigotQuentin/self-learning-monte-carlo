@@ -14,7 +14,6 @@ def wolff(Spins : np.ndarray, J : float, beta : float ): #
     s0=Spins[i,j]
     Spins[i, j] = -s0
     pile=[(i,j)]
-
     while len(pile)!=0:
         spin=pile.pop()
         cluster.append(spin)
@@ -25,5 +24,4 @@ def wolff(Spins : np.ndarray, J : float, beta : float ): #
                 if r<=p_add:
                     pile.append(nb)
                     Spins[nb] = -s0
-    
     return cluster
