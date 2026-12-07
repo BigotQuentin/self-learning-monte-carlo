@@ -86,7 +86,7 @@ plt.legend()
 plt.xlabel('Température')
 plt.ylabel('Binder ratio')
 plt.title(label="Simulation première")
-plt.savefig(f"Simulation1.png", dpi=300, bbox_inches="tight")
+plt.savefig(f"Simulation-MH-K0.png", dpi=300, bbox_inches="tight")
 plt.show()
 
 
