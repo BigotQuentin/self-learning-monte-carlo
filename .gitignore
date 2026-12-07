@@ -17,6 +17,7 @@ __pycache__/
 # Configuration d'un éditeur
 .vscode/
 .idea/
+.ipynb_checkpoints/
 
 # uv
 uv.lock
