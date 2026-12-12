@@ -12,7 +12,11 @@ Ising model with nearest-neighbour coupling $J$ and plaquette coupling $K$.
 2. Least-squares training of $H_\text{eff}$ on the nearest-neighbour correlations
 3. Wolff cluster algorithm built from $H_\text{eff}$, with the exact acceptance correction
 4. Autocorrelation times of Metropolis-Hastings, Naive Wolff ($J_\text{eff}=J$) and Wolff with $H_\text{eff}$, in computation time and in Monte Carlo steps, with error bars from independent chains
-5. Application: estimate of $T_c$ from the crossing of the Binder cumulant for several lattice sizes
+5. Application: estimate of $T_c$ from the crossing of the Binder cumulant for several lattice sizes. Previous results of the calculation of the curves are in the folder `results/`
+
+In this notebook, you can modify the hyperparameters **L, T, J, and K** and observe how the choice of **N_WARMUP** and **LENGTH_CYCLE** (the correlation time, expressed in steps) affects the fit of each model. The optimal values of these two parameters must be determined manually by examining the resulting curves.
+
+Once suitable values have been identified, they can be used to calculate $T_c$. You will see that each parameter matters: even relatively small changes can have a measurable impact on the final result.
 
 ## `slmc_fermions_en.ipynb`: double-exchange model (fermions)
 
