@@ -1,6 +1,6 @@
-import dossierdecode.learningH as trainingH
-import dossierdecode.Metropolis_Hasting_etape1 as etape1
-import dossierdecode.Metropolis_Hasting_etape3 as etape3
+import ancien_code.learningH as trainingH
+import ancien_code.Metropolis_Hasting_etape1 as etape1
+import ancien_code.Metropolis_Hasting_etape3 as etape3
 import numpy as np
 
 
